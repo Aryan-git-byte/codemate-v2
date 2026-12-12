@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/aff4c8cf-8c08-4db6-af1e-379ad70c50dd?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Overview:
 ![zine](zine/zine.png)
 # What is this??
